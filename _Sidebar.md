@@ -1,5 +1,6 @@
 **Теория**
 - [Начало](https://github.com/gvmcore/wiki/wiki/)
 - [Основы gVM](https://github.com/gvmcore/wiki/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-gVM)
+- [Пример-Криптосейфы](https://github.com/gvmcore/wiki/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%9A%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D1%81%D0%B5%D0%B9%D1%84%D1%8B)
 
 **[R&D](https://github.com/ethereum/wiki/wiki/R&D)**
