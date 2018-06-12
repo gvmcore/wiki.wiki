@@ -1,7 +1,8 @@
-Каналы Lightning Network VS Каналы GONT
+# GVM инновации. Обзор
 
-Сеть Lightning Network реализует протокол маршрутизации Onion [Onion Routing project], описывающий работу промежуточных узлов канала.
-https://www.cypherpunks.ca/~iang/pubs/SphinxOR.pdf
+## Каналы Lightning Network VS Каналы GVM
+
+Сеть Lightning Network реализует протокол маршрутизации Onion [Onion Routing project], описывающий работу промежуточных узлов канала [SphinxOR](https://www.cypherpunks.ca/~iang/pubs/SphinxOR.pdf).
  
 Ключевыми узлами в каналах GONT являются ядра gVM [инновация], которые создаются на основе данных доверенного дерева GONT Tree [инновация].
 
